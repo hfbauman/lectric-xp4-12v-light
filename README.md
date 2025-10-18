@@ -1,0 +1,2 @@
+# Motivation
+The Lectric XP4 runs the lighting systems directly from battery voltage, at ~48V. The headlights available from Lectric have insufficient brightness to properly illuminate the path under full darkness and at full speed. As 48V lights are difficult to come by, and the specs of the Lectric-proprietary controller are unavailable, this project details adding a 12V system and greatly improved lighting.
